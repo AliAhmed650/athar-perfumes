@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أثر — عطور تترك أثرها</title>
+<meta name="description" content="أثر: متجر عطور مختارة. تعرّف على مكونات كل عطر واطلبه على واتساب.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="lock">
+<svg width="0" height="0" style="position:absolute"><symbol id="logo" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M32 6C32 6 17 26 17 39a15 15 0 0 0 30 0C47 26 32 6 32 6Z"/><path d="M4 40c10-9 19-8 28-2s18 7 28-2M11 49c8-5 14-4 21 0s13 4 21-1"/></g></symbol></svg>
+
+<div id="loader" aria-hidden="true">
+  <svg><use href="#logo"/></svg><div class="bn" data-t="brand"></div><hr>
+  <h2 data-t="heroName"></h2><p data-t="heroSub"></p><div class="bar"><i></i></div>
+</div>
+
+<div id="progress"></div>
+<header>
+  <a class="brand" href="#essence"><svg><use href="#logo"/></svg><b data-t="brand"></b></a>
+  <nav><a href="#fragrance" data-t="nav1"></a><a href="#opening" data-t="nav2"></a><a href="#attraction" data-t="nav3"></a><a href="#collection" data-t="nav4"></a></nav>
+  <div class="tools">
+    <button id="lang" aria-label="Language"></button>
+    <button id="cartBtn"><span data-t="bag"></span><span class="count">0</span></button>
+    <button class="burger" id="menuBtn"><em data-t="menu" style="font-style:normal"></em><span></span></button>
+  </div>
+</header>
+<nav id="dots" aria-label="Sections"></nav>
+
+<main>
+<section id="essence">
+  <canvas class="fx" id="liquid"></canvas>
+  <div class="copy">
+    <svg class="mark rv" height="66"><use href="#logo"/></svg>
+    <h1 class="rv" style="--i:1"><span data-t="h1a"></span><em data-t="h1b"></em></h1>
+    <p class="sub rv" style="--i:2" data-t="heroSub"></p>
+    <p class="lead rv" style="--i:3" data-t="heroP"></p>
+    <a class="link rv" style="--i:4" href="#opening" data-t="discover"></a>
+  </div>
+  <span class="side" data-t="scroll"></span>
+</section>
+
+<section id="opening">
+  <div class="copy">
+    <p class="eyebrow rv" data-n="02"><i></i><span data-t="e2"></span></p>
+    <h2 class="t rv" style="--i:1"><span data-t="t2a"></span><em data-t="t2b"></em></h2><div class="rule rv" style="--i:2"></div>
+    <p class="lead rv" style="--i:3" data-t="p2"></p>
+    <dl class="specs rv" style="--i:4"><div><dt data-t="accords"></dt><dd data-t="ac2"></dd></div><div><dt data-t="feel"></dt><dd data-t="feel2"></dd></div></dl>
+  </div>
+  <figure class="rv" style="--i:2"><div class="frame"><canvas class="fx" data-scene="spice"></canvas></div><figcaption class="caption" data-t="cap2"></figcaption></figure>
+</section>
+
+<section id="heart" class="chapter">
+  <canvas class="fx" data-scene="heart"></canvas>
+  <div class="copy">
+    <p class="eyebrow rv" data-n="03"><i></i><span data-t="e3"></span></p>
+    <h2 class="t rv" style="--i:1"><span data-t="t3a"></span><em data-t="t3b"></em></h2><div class="rule rv" style="--i:2"></div>
+    <p class="lead rv" style="--i:3" data-t="p3"></p><p class="accords rv" style="--i:4" data-t="ac3"></p>
+  </div>
+</section>
+
+<section id="depth" class="chapter">
+  <canvas class="fx" data-scene="depth"></canvas>
+  <canvas class="fx" id="smoke" style="z-index:-2;mix-blend-mode:screen"></canvas>
+  <div class="copy">
+    <p class="eyebrow rv" data-n="04"><i></i><span data-t="e4"></span></p>
+    <h2 class="t rv" style="--i:1"><span data-t="t4a"></span><em data-t="t4b"></em></h2><div class="rule rv" style="--i:2"></div>
+    <p class="lead rv" style="--i:3" data-t="p4"></p><p class="accords rv" style="--i:4" data-t="ac4"></p>
+  </div>
+</section>
+
+<section id="fragrance">
+  <div class="copy">
+    <p class="eyebrow rv" data-n="05"><i></i><span data-t="e5"></span></p>
+    <h2 class="t rv" style="--i:1"><span data-t="t5a" lang="en"></span><em data-t="t5b" lang="en"></em></h2><div class="rule rv" style="--i:2"></div>
+    <p class="lead rv" style="--i:3" data-t="p5"></p>
+    <dl class="specs rv" style="--i:4">
+      <div><dt data-t="sName"></dt><dd>Stronger With You</dd></div>
+      <div><dt data-t="sHouse"></dt><dd>Emporio Armani</dd></div>
+      <div><dt data-t="sConc"></dt><dd>Eau de Toilette</dd></div>
+      <div><dt data-t="sId"></dt><dd><span class="dot"></span><span data-t="amber"></span></dd></div>
+    </dl>
+    <button class="link rv" style="--i:5" data-view="amber" data-t="explore"></button>
+  </div>
+  <div class="stage"><canvas class="back"></canvas><img src="assets/bottle.webp" alt="Stronger With You"><canvas class="front"></canvas></div>
+</section>
+
+<section id="attraction">
+  <div class="film rv"><img src="assets/man.webp" alt=""><canvas id="mist"></canvas></div>
+  <div class="copy">
+    <p class="eyebrow rv" data-n="06"><i></i><span data-t="e6"></span></p>
+    <h2 class="t rv" style="--i:1"><span data-t="t6a"></span><em data-t="t6b"></em></h2><div class="rule rv" style="--i:2"></div>
+    <p class="lead rv" style="--i:3" data-t="p6"></p><p class="quote rv" style="--i:4" data-t="q6"></p>
+  </div>
+</section>
+
+<section id="signature">
+  <img class="bg" src="assets/amber.webp" alt=""><div class="rays"></div>
+  <div class="copy">
+    <p class="eyebrow rv" data-n="07"><i></i><span data-t="e7"></span></p>
+    <p class="accords rv" style="--i:1" lang="en">Emporio Armani · Eau de Toilette</p>
+    <h2 class="t rv" style="--i:2" lang="en">Stronger With You.</h2>
+    <p class="sub rv" style="--i:3;color:var(--gold)" data-t="s7"></p><div class="rule rv" style="--i:4"></div>
+    <div class="rv" style="--i:5"><button class="btn" data-add="amber" data-t="add"></button><a class="link" href="#collection" data-t="all"></a></div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="head rv"><h2 class="t" data-t="colT"></h2><div class="filters"></div></div>
+  <div class="grid"></div>
+</section>
+
+<section id="finder"><div class="quiz rv" aria-live="polite"></div></section>
+</main>
+
+<footer>
+  <div><svg height="48"><use href="#logo"/></svg><h3 data-t="brand"></h3><p class="sub" data-t="tag" style="color:var(--gold)"></p></div>
+  <div><h4 data-t="index"></h4><ul id="findex"></ul></div>
+  <a class="top" href="#essence" data-t="top"></a>
+  <p class="legal" data-t="legal"></p>
+</footer>
+
+<div class="overlay" id="menu"><button class="close" aria-label="Close">×</button>
+  <a href="#essence" data-t="home"></a><a href="#opening" data-t="nav2"></a><a href="#fragrance" data-t="nav1"></a><a href="#collection" data-t="nav4"></a><a href="#finder" data-t="findNav"></a></div>
+<div class="overlay shade" id="modal" role="dialog" aria-modal="true"></div>
+<div class="overlay shade" id="cart" role="dialog" aria-modal="true"><aside></aside></div>
+<div id="toast" role="status"></div><div id="glow"></div>
+<script src="app.js"></script>
+</body></html>
